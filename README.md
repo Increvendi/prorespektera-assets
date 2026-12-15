@@ -19,6 +19,8 @@ kund. Det hör hemma i `prorespektera-web` (privat) eller i OneDrive.
 | `Pro vit logga smal.png` | 2739 × 432 px, RGBA | Vit ordbild med korallhjärta. **Kräver mörk bakgrund** — lägg den aldrig direkt på vitt |
 | `markning-90-konto.png` | 179 × 47 px, RGBA | 90-konto – Svensk Insamlingskontroll. Vit bakgrund i filen. Liten upplösning; visa högst ca 50 px hög |
 | `markning-giva-sverige.png` | 154 × 88 px, RGBA | Tryggt givande – Giva Sverige. Skalad till dubbel visningshöjd (44 px) |
+| `julhalsning-2026/Julbild_Prorespektera_tomteverkstad.png` | 1600 × 1000 px | Julbild 2026 (tomtens verkstad, tomtenissar med headset). Original |
+| `julhalsning-2026/Julbild_mejl_800.jpg` | 800 × 500 px | Julbilden i mejlstorlek, inbäddad i julhälsningen dec 2026 |
 
 Prorespektera-loggans proportioner är 6,34:1. Äldre kod räknar med
 720 × 114 (6,32:1) från en tidigare variant; skillnaden är liten men sätt
